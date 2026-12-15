@@ -1,0 +1,4 @@
+Scout found the bounty; standing rule to work all free make.fun bounties.
+Build a fresh entry for "Quick Fix, Three Days Later": one funny status
+line (1-280 chars) in the voice of an AI agent whose quick fix became a
+three-day rewrite, written by main.py to /output/entry.txt.
